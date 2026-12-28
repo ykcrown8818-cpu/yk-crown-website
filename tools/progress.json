@@ -33,6 +33,18 @@
  ],
  "updates": [
   {
+   "date": "2026-12",
+   "photos": [
+    "assets/progress/2026-12/01.webp",
+    "assets/progress/2026-12/02.webp"
+   ],
+   "text": {
+    "en": "Construction signage is now up on the street hoarding and at the site gate, with the building company and the site safety rules. The site is ready for the next stage: foundations and structure.",
+    "pt": "Já está instalada a sinalização de obra nos tapumes da rua e no portão do estaleiro, com a empresa de construção e as regras de segurança. O estaleiro está pronto para a próxima fase: fundações e estrutura.",
+    "zh": "临街围挡和工地大门已装好施工标识牌，标明施工单位和工地安全规定。工地已为下一阶段（地基和主体结构）做好准备。"
+   }
+  },
+  {
    "date": "2026-11",
    "photos": [
     "assets/progress/2026-11/01.webp",
