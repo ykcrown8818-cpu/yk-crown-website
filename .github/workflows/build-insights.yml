@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # latest main, not the commit at trigger time, so queued runs build on the previous run's result
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
